@@ -1,0 +1,14 @@
+# deps
+node_modules/
+
+# Browser session profiles (contains cookies & credentials)
+automation/profiles/
+
+# Local database
+data.db
+data.db-shm
+data.db-wal
+
+# Env
+.env
+.env.local
